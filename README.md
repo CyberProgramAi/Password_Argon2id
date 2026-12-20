@@ -1,7 +1,7 @@
 
 # Password Encryption Argon2 
 --------------------------------------------------------
-```
+```bash
 git clone https://github.com/CyberProgramAi/Password_Argon2id.git
 ```
 -------------------------------------------------------
